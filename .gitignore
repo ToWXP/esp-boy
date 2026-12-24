@@ -1,0 +1,22 @@
+# Emulator core (download it yourself, see firmware/README.md)
+peanut_gb.h
+
+# Never commit game files or saves
+*.gb
+*.gbc
+*.sav
+
+# Arduino / build output
+build/
+*.elf
+*.bin
+*.hex
+*.map
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
+.idea/
